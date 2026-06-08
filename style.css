@@ -1,0 +1,111 @@
+/* --- 基礎設定 --- */
+* { margin: 0;
+    padding: 0;
+    transition:
+    background-color 0.3s,
+    color 0.3s,
+    border-color 0.3s,
+    box-shadow 0.3s;
+ }
+body {
+    overflow-x: auto;
+    background-color: #f8f9fa;
+}
+body.dark-bg {
+    background-color: #1a1c1e;
+ }
+
+
+/* --- 控制面板--- */
+.control-panel {
+    width: 100%; max-width: 800px; margin: 30px auto 0 auto;
+    padding: 0 20px; box-sizing: border-box;
+    display: flex; justify-content: space-between; align-items: center;
+    flex-wrap: wrap; gap: 15px;
+}
+@media (max-width: 600px) {
+    .control-panel { flex-direction: column; gap: 20px; }
+    .btn-group { width: 100%; justify-content: center; }
+}
+
+
+/* --- 按鈕 --- */
+.font-size-controller { display: flex; align-items: center; font-family: sans-serif; font-weight: bold; color: #444; gap: 8px; }
+body.dark-bg .font-size-controller { color: #ccc; }
+.font-size-controller input[type="range"] { width: 150px; cursor: pointer; accent-color: #318bcc; }
+.btn-group { display: flex; align-items: center; gap: 12px; }
+
+
+.switch-btn {
+    background: transparent !important; border: 1px solid #333333 !important; border-radius: 6px !important;
+    height: 38px; line-height: 38px; padding: 0 14px !important;
+    color: #333333 !important; cursor: pointer; font-weight: bold; font-size: 0.9em;
+    display: flex; align-items: center; justify-content: center; gap: 6px;
+    min-width: 130px; white-space: nowrap; box-sizing: border-box;
+}
+.switch-btn:focus { outline: none !important; box-shadow: none !important; }
+.switch-btn:disabled { color: #aaaaaa !important; border-color: #dddddd !important; cursor: not-allowed !important; opacity: 0.6; }
+body.dark-bg .switch-btn:not(:disabled) { color: #fff !important; border: 1px solid #ffffff !important; }
+body.dark-bg .switch-btn:not(:disabled):hover { color: #318bcc !important; border-color: #318bcc !important; }
+.icon-moon { width: 12px; height: 12px; border-radius: 50%; box-shadow: -4px 4px 0 0 #333333; transform: rotate(-15deg); display: inline-block; margin-top: -3px; }
+body.dark-bg .icon-moon { box-shadow: -4px 4px 0 0 #ffffff; }
+
+
+/* ---文章區塊 --- */
+.box {
+    border: 2px solid gray; max-width: 800px;
+    margin: 20px auto 50px auto; box-sizing: border-box; color: #000;
+    width: calc(100% - 40px); padding: 40px; overflow: hidden;
+}
+
+
+.box h2 { text-align: left; margin-bottom: 15px; font-size: 1.8em; }
+.box .date { display: block; color: #666; margin-bottom: 20px; font-size: 0.9em; }
+
+
+/* 橫式圖片：RWD 置中/環繞 */
+.box figure {
+    float: none !important; width: 100%; max-width: 320px;
+    margin: 0 auto 15px auto !important; border: 2.5px solid #318bcc;
+    padding: 8px; display: block; box-sizing: border-box; background-color: transparent;
+}
+@media (min-width: 600px) {
+    .box figure { float: left !important; margin: 0 25px 15px 0 !important; }
+}
+
+
+.box img { display: block; width: 100%; height: auto; margin-bottom: 8px; }
+.box p { display: block; font-size: 16px; line-height: 1.8; margin-bottom: 1.5em; text-align: justify; }
+
+
+/* --- 直書模式--- */
+.box.vertical-mode {
+    writing-mode: vertical-rl; height: 600px;
+    width: auto; min-width: 650px; max-width: 95%;
+    padding: 40px 30px; margin: 20px auto 50px auto; overflow-x: auto;
+}
+
+
+.box.vertical-mode h2 { margin-left: 0; margin-bottom: 20px; }
+.box.vertical-mode .date { margin-left: 20px; margin-bottom: 20px; margin-right: 15px; display: block; }
+
+
+.box.vertical-mode figure {
+    float: left !important;
+    margin: 0 0 15px 20px !important;
+    writing-mode: horizontal-tb;
+}
+.box.vertical-mode p {
+    display: block;
+    writing-mode: vertical-rl; 
+    margin: 0 0 0 1.5em !important;     
+    line-height: 1.8;
+    text-align: justify;
+}
+
+
+/* --- 暗黑模式 --- */
+.box.dark-mode { background-color: #2d3135; border-color: #4a4e52; color: #e3e6e8; }
+.box.dark-mode h2 { color: #ffffff; }
+.box.dark-mode .date { color: #a0a5a9; }
+

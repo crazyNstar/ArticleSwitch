@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-Hant.tw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ArticleSwitch|文章排版切換</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="control-panel">
+        <div class="font-size-controller">
+            <span class="font-label">A-</span>
+            <input type="range" id="fontSizeSlider" min="14" max="26" value="16" step="1">
+            <span class="font-label">A+</span>
+            <span style="font-size: 0.8em; color: #888; font-weight: normal; margin-left: 5px;" id="sizeDisplay">(16px)</span>
+        </div>
+        <div class="btn-group">
+            <button class="switch-btn" id="darkBtn" title="切換黑夜模式">
+                <span class="icon-moon"></span> 關燈
+            </button>
+            <button class="switch-btn" id="langBtn">English</button>
+            <button class="switch-btn" id="toggleBtn">切換為中文直書</button>
+        </div>
+    </div>
+
+    <div class="box" id="articleBox">
+        <div id="articleContent">
+            <h2>從海洋深處到臥室床頭：揭開 IKEA 鯊魚 BLÅHAJ 的「藍色傳奇」</h2>
+            <span class="date">2026-04-28</span>
+            <figure>
+                <a href="https://www.ikea.com.tw/zh/products/kids-toys/comfort-toys/blahaj-art-10373589" target="_blank">
+                    <img src="Pictures/blahajs.png" alt="IKEA 鯊魚">
+                </a>
+                <figcaption>圖源來自IKEA台灣／許多人以為 IKEA 鯊魚只有一種，但事實上，這隻藍色巨星經歷過幾次重要的物種演化。</figcaption>
+            </figure>
+            <p>IKEA 鯊魚的故事始於2010年推出的Grössby。當時的設計與現在略有不同，顏色偏深灰色，背鰭與尾鰭的形狀較為剛硬。Grössby在市場上的反應雖然不錯，但並未引發全球性的熱潮。到了 2012 年，Grössby宣告停產，鯊魚家族曾短暫地從貨架上消失。</p>
+            <p>沈寂兩年後，IKEA於2014年正式發表了改良後的BLÅHAJ（瑞典語意為「大青鯊」）。設計師調整了配色，選用了更具親和力的明亮灰藍色，並優化了填充物的柔軟度，讓它更適合環抱。正式 2014 年的這個版本，開啟了往後十年的「鯊魚盛世」。</p>
+            <p>這隻有著憨厚表情、水汪汪大眼的大青鯊，在過去十年間橫掃全球，穩做IKEA填充玩具界的銷量王座。有趣的是，這隻鯊魚曾面臨「滅絕危機」。2021 年，英國IKEA曾因供應鏈問題一度宣佈鯊魚將下架，引發全球網友集體哀悼與請願，這場危機反而讓BLÅHAJ的身價與討論度攀上巔峰，最終IKEA決定保留這款藍色傳奇。</p>
+            <p>BLÅHAJ的設計核心在於「擬人化的陪伴」。它長達100公分的體型，剛好是成年人擁抱的最佳尺寸。而最關鍵的設計細節在於那雙刺繡眼睛。不同於市面上常見的塑膠鈕扣眼，IKEA自1997年起為了提升兒童玩耍的安全性，全面改用刺繡五官，防止幼童誤吞零件。這項改動意外賦予了鯊魚一種「空洞卻溫柔」的神情，彷彿無論你多累、多委屈，它都能毫無怨言地聽你傾訴。內部填充物則選用 100% 再生聚酯繊維，體現了品牌對永續發展的承諾。</p>
+            <p>BLÅHAJ之所以能超越年齡層，社交媒體功不可沒。網友們熱衷於將鯊魚放在餐桌旁喝咖啡、坐在電腦前加班，或是蓋著被子「賴床」。這種「厭世感偏」與現代人的生活高度重合，讓它成為最佳的心理慰藉。</p>
+            <p>根據2026年初的最新數據，BLÅHAJ的全球累積銷量已突破數千萬隻。BLÅHAJ熱潮並未隨時間消退，反而因產品線的擴張而更顯穩固。100公分的經典大鯊與2022起販售的小鯊，這兩款尺寸的組合銷售，在 2026 年的促銷活動中，創下了單日賣出超過五萬組的驚人紀錄。</p>
+            <p>BLÅHAJ的成功證明了：在充滿壓力的數位時代，人們需要的往往不是精密的電子產品，而是一個柔軟、安全且帶點幽默感的出口。從 2010 年的 Grossby 到如今遍布全球的BLÅHAJ，IKEA大青鯊用它十幾年的進化史告訴我們：溫慢與陪伴，永遠是人類最核心的需求。</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
